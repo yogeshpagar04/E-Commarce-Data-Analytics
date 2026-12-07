@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Sales Analytics & BI Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Executive Header -->
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-badge">BI</div>
+        <div>
+          <h1>E-Commerce Sales Analytics &amp; Business Intelligence Dashboard</h1>
+          <p class="subtitle">
+            <span class="pill-synthetic">Synthetic Dataset</span>
+            <span id="metaSummary">Loading 2023–2025 order telemetry...</span>
+          </p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="year-pills" id="yearPills" role="group" aria-label="Quick Year Filter">
+          <button class="year-btn active" data-year="ALL">All Years</button>
+          <button class="year-btn" data-year="2023">2023</button>
+          <button class="year-btn" data-year="2024">2024</button>
+          <button class="year-btn" data-year="2025">2025</button>
+        </div>
+        <button id="resetFiltersBtn" class="reset-btn" type="button">Reset Filters</button>
+      </div>
+    </header>
+
+    <!-- Interactive Slicers Bar -->
+    <section class="slicers-bar" aria-label="Dashboard Slicers">
+      <div class="slicer-group">
+        <label for="dateFrom">Start Date</label>
+        <input type="date" id="dateFrom" />
+      </div>
+      <div class="slicer-group">
+        <label for="dateTo">End Date</label>
+        <input type="date" id="dateTo" />
+      </div>
+      <div class="slicer-group">
+        <label for="regionFilter">Region</label>
+        <select id="regionFilter">
+          <option value="ALL">All Regions</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="categoryFilter">Category</label>
+        <select id="categoryFilter">
+          <option value="ALL">All Categories</option>
+        </select>
+      </div>
+      <div class="slicer-group">
+        <label for="segmentFilter">Customer Segment</label>
+        <select id="segmentFilter">
+          <option value="ALL">All Segments</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Row 1: KPI Cards -->
+    <section class="kpi-grid" aria-label="Executive KPIs">
+      <article class="kpi-card">
+        <div class="kpi-label">Total Revenue</div>
+        <div class="kpi-value" id="kpiRevenue">$0</div>
+        <div class="kpi-sub" id="kpiRevenueSub">—</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Total Profit</div>
+        <div class="kpi-value kpi-teal" id="kpiProfit">$0</div>
+        <div class="kpi-sub" id="kpiProfitSub">—</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Total Orders</div>
+        <div class="kpi-value" id="kpiOrders">0</div>
+        <div class="kpi-sub" id="kpiOrdersSub">—</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Average Order Value</div>
+        <div class="kpi-value" id="kpiAov">$0</div>
+        <div class="kpi-sub" id="kpiAovSub">—</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Profit Margin &amp; Retention</div>
+        <div class="kpi-value kpi-amber" id="kpiMargin">0%</div>
+        <div class="kpi-sub" id="kpiMarginSub">—</div>
+      </article>
+    </section>
+
+    <!-- Row 2: Monthly Revenue Trend + Category & Region -->
+    <section class="grid-row-2">
+      <article class="panel panel-wide">
+        <div class="panel-header">
+          <div>
+            <h2>Monthly Revenue &amp; Profit Trend</h2>
+            <p class="panel-note">Hover points for exact monthly revenue, profit, margin, and orders</p>
+          </div>
+          <div class="legend-inline">
+            <span><i class="dot dot-navy"></i> Revenue</span>
+            <span><i class="dot dot-teal"></i> Profit</span>
+          </div>
+        </div>
+        <div id="monthlyChart" class="chart-container"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Sales by Category</h2>
+            <p class="panel-note">Click a category bar to cross-filter</p>
+          </div>
+        </div>
+        <div id="categoryChart" class="chart-container"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Sales &amp; Margin by Region</h2>
+            <p class="panel-note">Click a region to filter dashboard</p>
+          </div>
+        </div>
+        <div id="regionChart" class="chart-container"></div>
+      </article>
+    </section>
+
+    <!-- Row 3: Top 10 Products + Profit Margin Analysis + Customer Segments -->
+    <section class="grid-row-3">
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Top 10 Products by Revenue</h2>
+            <p class="panel-note">Ranked by net sales with profit margin %</p>
+          </div>
+        </div>
+        <div id="topProductsChart" class="chart-container"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Profit Margin Analysis (Discount Impact)</h2>
+            <p class="panel-note">Net margin % &amp; loss rate by discount tier</p>
+          </div>
+        </div>
+        <div id="marginChart" class="chart-container"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Customer Segment &amp; Retention</h2>
+            <p class="panel-note">Segment revenue/AOV &amp; purchase frequency tiers</p>
+          </div>
+        </div>
+        <div id="segmentChart" class="chart-container"></div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>E-Commerce Sales Analytics &amp; Business Intelligence Dashboard • Powered by cleaned synthetic data (11,882 records)</span>
+      <span id="activeFilterSummary">Showing all records</span>
+    </footer>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="status" aria-hidden="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>

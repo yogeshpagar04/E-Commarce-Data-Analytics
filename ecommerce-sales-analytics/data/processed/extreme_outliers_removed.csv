@@ -1,0 +1,19 @@
+Order ID,Order Date,Customer ID,Product Name,Category,Subcategory,Sales,Quantity,Discount,Profit,Region,Segment,Payment Method,Is Synthetic,Is Outlier
+SYN-2024-104852,2024-06-07,CUST-10269,Dry-Erase Whiteboard Kit,Office Supplies,Writing & Art,31103.59,1,0.0,12782.53,East,Consumer,Credit Card,True,True
+SYN-2024-103483,2024-01-16,CUST-10750,TaskPro Lumbar Office Chair,Furniture,Chairs & Seating,42288.04,2,0.0,13380.43,West,Home Office,Debit Card,True,True
+SYN-2024-105362,2024-07-24,CUST-10448,Hanging File Folder Box (50ct),Office Supplies,Binders & Organization,44656.19,3,0.1,11363.19,West,Corporate,Credit Card,True,True
+SYN-2023-100440,2023-03-06,CUST-10001,Conference Leather Armchair,Furniture,Chairs & Seating,37618.67,1,0.19,9756.38,Central,Corporate,Debit Card,True,True
+SYN-2023-101248,2023-06-15,CUST-10342,Dry-Erase Whiteboard Kit,Office Supplies,Writing & Art,42122.97,1,0.0,12894.0,South,Home Office,Credit Card,True,True
+SYN-2025-108883,2025-05-15,CUST-10450,SteelLock 3-Drawer Cabinet,Furniture,Storage & Bookcases,47128.64,6,0.1,7309.97,East,Corporate,UPI / Digital Wallet,True,True
+SYN-2025-110309,2025-09-10,CUST-11420,Corner Floating Shelf Set,Furniture,Storage & Bookcases,40887.23,1,0.0,12356.2,South,Home Office,Credit Card,True,True
+SYN-2024-106111,2024-09-30,CUST-10341,ErgoMech Wireless Keyboard,Technology,Accessories & Peripherals,41309.91,1,0.0,6716.58,West,Consumer,UPI / Digital Wallet,True,True
+SYN-2025-109371,2025-06-26,CUST-10110,Hardcover Dot-Grid Journal,Office Supplies,Paper & Notebooks,27705.5,2,0.0,6181.59,East,Home Office,Debit Card,True,True
+SYN-2025-111208,2025-11-14,CUST-10144,Modular 5-Tier Bookcase,Furniture,Storage & Bookcases,44177.38,2,0.45,11048.08,West,Corporate,UPI / Digital Wallet,True,True
+SYN-2023-103097,2023-12-10,CUST-10686,ThunderHub USB-C Dock,Technology,Accessories & Peripherals,43093.69,1,0.0,9198.76,West,Consumer,UPI / Digital Wallet,True,True
+SYN-2025-111952,2025-12-29,CUST-10872,Recycled Sticky Note Mega Pack,Office Supplies,Paper & Notebooks,25270.76,3,0.24,12156.29,Central,Consumer,UPI / Digital Wallet,True,True
+SYN-2025-109882,2025-08-07,CUST-10057,Recycled Sticky Note Mega Pack,Office Supplies,Paper & Notebooks,28172.31,1,0.05,11880.72,Central,Consumer,Debit Card,True,True
+SYN-2024-105315,2024-07-18,CUST-10687,Archival Gel Pen Set (24ct),Office Supplies,Writing & Art,31352.82,2,0.0,10579.55,West,Consumer,Net Banking,True,True
+SYN-2025-111474,2025-11-30,CUST-10859,Desktop Mesh Organizer Tray,Office Supplies,Binders & Organization,25935.81,1,0.2,6813.16,East,Consumer,UPI / Digital Wallet,True,True
+SYN-2023-101142,2023-06-04,CUST-10010,TabStudio Pro 12,Technology,Smartphones & Tablets,40445.38,1,0.05,8593.31,South,Consumer,Credit Card,True,True
+SYN-2024-107115,2024-12-14,CUST-10033,PixelWave 8 5G,Technology,Smartphones & Tablets,38859.32,2,0.45,10920.25,East,Consumer,UPI / Digital Wallet,True,True
+SYN-2024-106656,2024-11-11,CUST-10076,Desktop Mesh Organizer Tray,Office Supplies,Binders & Organization,41740.98,2,0.35,8350.44,West,Consumer,Credit Card,True,True

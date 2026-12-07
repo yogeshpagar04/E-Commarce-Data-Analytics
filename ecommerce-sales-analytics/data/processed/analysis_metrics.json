@@ -1,0 +1,922 @@
+{
+  "kpis": {
+    "total_orders": 11882,
+    "unique_customers": 2191,
+    "total_units_sold": 27552,
+    "total_revenue": 8282108.69,
+    "total_profit": 1328813.34,
+    "average_order_value": 697.03,
+    "median_order_value": 264.38,
+    "sales_std_dev": 1050.54,
+    "overall_profit_margin_pct": 16.04,
+    "median_profit_per_order": 35.47,
+    "avg_discount_pct": 10.38,
+    "loss_making_orders": 931,
+    "loss_making_orders_pct": 7.84,
+    "discount_margin_correlation": -0.6837
+  },
+  "repeat_customer_summary": {
+    "repeat_customers": 1791,
+    "repeat_customer_rate_pct": 81.74,
+    "repeat_revenue_share_pct": 96.51
+  },
+  "yearly": [
+    {
+      "Order Year": 2023,
+      "Total_Orders": 3337,
+      "Unique_Customers": 1397,
+      "Total_Units": 7723,
+      "Total_Revenue": 2276636.01,
+      "Total_Profit": 361942.51,
+      "AOV": 682.24,
+      "Profit_Margin_Pct": 15.9,
+      "YoY_Revenue_Growth_Pct": NaN,
+      "YoY_Profit_Growth_Pct": NaN
+    },
+    {
+      "Order Year": 2024,
+      "Total_Orders": 3995,
+      "Unique_Customers": 1511,
+      "Total_Units": 9208,
+      "Total_Revenue": 2817831.53,
+      "Total_Profit": 449386.1,
+      "AOV": 705.34,
+      "Profit_Margin_Pct": 15.95,
+      "YoY_Revenue_Growth_Pct": 23.77,
+      "YoY_Profit_Growth_Pct": 24.16
+    },
+    {
+      "Order Year": 2025,
+      "Total_Orders": 4550,
+      "Unique_Customers": 1585,
+      "Total_Units": 10621,
+      "Total_Revenue": 3187641.15,
+      "Total_Profit": 517484.73,
+      "AOV": 700.58,
+      "Profit_Margin_Pct": 16.23,
+      "YoY_Revenue_Growth_Pct": 13.12,
+      "YoY_Profit_Growth_Pct": 15.15
+    }
+  ],
+  "monthly": [
+    {
+      "Year-Month": "2023-01",
+      "Order Year": 2023,
+      "Order Month": 1,
+      "Total_Orders": 207,
+      "Total_Revenue": 163193.42,
+      "Total_Profit": 27681.76,
+      "Profit_Margin_Pct": 16.96,
+      "MoM_Revenue_Growth_Pct": NaN
+    },
+    {
+      "Year-Month": "2023-02",
+      "Order Year": 2023,
+      "Order Month": 2,
+      "Total_Orders": 175,
+      "Total_Revenue": 124388.31,
+      "Total_Profit": 20879.77,
+      "Profit_Margin_Pct": 16.79,
+      "MoM_Revenue_Growth_Pct": -23.78
+    },
+    {
+      "Year-Month": "2023-03",
+      "Order Year": 2023,
+      "Order Month": 3,
+      "Total_Orders": 247,
+      "Total_Revenue": 174176.61,
+      "Total_Profit": 28048.84,
+      "Profit_Margin_Pct": 16.1,
+      "MoM_Revenue_Growth_Pct": 40.03
+    },
+    {
+      "Year-Month": "2023-04",
+      "Order Year": 2023,
+      "Order Month": 4,
+      "Total_Orders": 234,
+      "Total_Revenue": 153107.05,
+      "Total_Profit": 26856.46,
+      "Profit_Margin_Pct": 17.54,
+      "MoM_Revenue_Growth_Pct": -12.1
+    },
+    {
+      "Year-Month": "2023-05",
+      "Order Year": 2023,
+      "Order Month": 5,
+      "Total_Orders": 248,
+      "Total_Revenue": 163414.76,
+      "Total_Profit": 25597.34,
+      "Profit_Margin_Pct": 15.66,
+      "MoM_Revenue_Growth_Pct": 6.73
+    },
+    {
+      "Year-Month": "2023-06",
+      "Order Year": 2023,
+      "Order Month": 6,
+      "Total_Orders": 280,
+      "Total_Revenue": 195488.13,
+      "Total_Profit": 32042.86,
+      "Profit_Margin_Pct": 16.39,
+      "MoM_Revenue_Growth_Pct": 19.63
+    },
+    {
+      "Year-Month": "2023-07",
+      "Order Year": 2023,
+      "Order Month": 7,
+      "Total_Orders": 253,
+      "Total_Revenue": 176599.2,
+      "Total_Profit": 30838.55,
+      "Profit_Margin_Pct": 17.46,
+      "MoM_Revenue_Growth_Pct": -9.66
+    },
+    {
+      "Year-Month": "2023-08",
+      "Order Year": 2023,
+      "Order Month": 8,
+      "Total_Orders": 302,
+      "Total_Revenue": 198428.88,
+      "Total_Profit": 33671.4,
+      "Profit_Margin_Pct": 16.97,
+      "MoM_Revenue_Growth_Pct": 12.36
+    },
+    {
+      "Year-Month": "2023-09",
+      "Order Year": 2023,
+      "Order Month": 9,
+      "Total_Orders": 303,
+      "Total_Revenue": 198902.94,
+      "Total_Profit": 34429.25,
+      "Profit_Margin_Pct": 17.31,
+      "MoM_Revenue_Growth_Pct": 0.24
+    },
+    {
+      "Year-Month": "2023-10",
+      "Order Year": 2023,
+      "Order Month": 10,
+      "Total_Orders": 327,
+      "Total_Revenue": 206522.24,
+      "Total_Profit": 33910.66,
+      "Profit_Margin_Pct": 16.42,
+      "MoM_Revenue_Growth_Pct": 3.83
+    },
+    {
+      "Year-Month": "2023-11",
+      "Order Year": 2023,
+      "Order Month": 11,
+      "Total_Orders": 382,
+      "Total_Revenue": 259432.17,
+      "Total_Profit": 35660.83,
+      "Profit_Margin_Pct": 13.75,
+      "MoM_Revenue_Growth_Pct": 25.62
+    },
+    {
+      "Year-Month": "2023-12",
+      "Order Year": 2023,
+      "Order Month": 12,
+      "Total_Orders": 379,
+      "Total_Revenue": 262982.3,
+      "Total_Profit": 32324.79,
+      "Profit_Margin_Pct": 12.29,
+      "MoM_Revenue_Growth_Pct": 1.37
+    },
+    {
+      "Year-Month": "2024-01",
+      "Order Year": 2024,
+      "Order Month": 1,
+      "Total_Orders": 224,
+      "Total_Revenue": 179774.33,
+      "Total_Profit": 30734.89,
+      "Profit_Margin_Pct": 17.1,
+      "MoM_Revenue_Growth_Pct": -31.64
+    },
+    {
+      "Year-Month": "2024-02",
+      "Order Year": 2024,
+      "Order Month": 2,
+      "Total_Orders": 241,
+      "Total_Revenue": 151995.04,
+      "Total_Profit": 25266.58,
+      "Profit_Margin_Pct": 16.62,
+      "MoM_Revenue_Growth_Pct": -15.45
+    },
+    {
+      "Year-Month": "2024-03",
+      "Order Year": 2024,
+      "Order Month": 3,
+      "Total_Orders": 305,
+      "Total_Revenue": 187507.86,
+      "Total_Profit": 29759.38,
+      "Profit_Margin_Pct": 15.87,
+      "MoM_Revenue_Growth_Pct": 23.36
+    },
+    {
+      "Year-Month": "2024-04",
+      "Order Year": 2024,
+      "Order Month": 4,
+      "Total_Orders": 305,
+      "Total_Revenue": 243191.48,
+      "Total_Profit": 40733.57,
+      "Profit_Margin_Pct": 16.75,
+      "MoM_Revenue_Growth_Pct": 29.7
+    },
+    {
+      "Year-Month": "2024-05",
+      "Order Year": 2024,
+      "Order Month": 5,
+      "Total_Orders": 323,
+      "Total_Revenue": 228867.21,
+      "Total_Profit": 38429.94,
+      "Profit_Margin_Pct": 16.79,
+      "MoM_Revenue_Growth_Pct": -5.89
+    },
+    {
+      "Year-Month": "2024-06",
+      "Order Year": 2024,
+      "Order Month": 6,
+      "Total_Orders": 325,
+      "Total_Revenue": 226582.5,
+      "Total_Profit": 34382.7,
+      "Profit_Margin_Pct": 15.17,
+      "MoM_Revenue_Growth_Pct": -1.0
+    },
+    {
+      "Year-Month": "2024-07",
+      "Order Year": 2024,
+      "Order Month": 7,
+      "Total_Orders": 315,
+      "Total_Revenue": 250145.71,
+      "Total_Profit": 41138.85,
+      "Profit_Margin_Pct": 16.45,
+      "MoM_Revenue_Growth_Pct": 10.4
+    },
+    {
+      "Year-Month": "2024-08",
+      "Order Year": 2024,
+      "Order Month": 8,
+      "Total_Orders": 311,
+      "Total_Revenue": 214919.45,
+      "Total_Profit": 38809.93,
+      "Profit_Margin_Pct": 18.06,
+      "MoM_Revenue_Growth_Pct": -14.08
+    },
+    {
+      "Year-Month": "2024-09",
+      "Order Year": 2024,
+      "Order Month": 9,
+      "Total_Orders": 362,
+      "Total_Revenue": 277624.35,
+      "Total_Profit": 48135.88,
+      "Profit_Margin_Pct": 17.34,
+      "MoM_Revenue_Growth_Pct": 29.18
+    },
+    {
+      "Year-Month": "2024-10",
+      "Order Year": 2024,
+      "Order Month": 10,
+      "Total_Orders": 376,
+      "Total_Revenue": 264743.2,
+      "Total_Profit": 40407.48,
+      "Profit_Margin_Pct": 15.26,
+      "MoM_Revenue_Growth_Pct": -4.64
+    },
+    {
+      "Year-Month": "2024-11",
+      "Order Year": 2024,
+      "Order Month": 11,
+      "Total_Orders": 436,
+      "Total_Revenue": 276437.57,
+      "Total_Profit": 38147.02,
+      "Profit_Margin_Pct": 13.8,
+      "MoM_Revenue_Growth_Pct": 4.42
+    },
+    {
+      "Year-Month": "2024-12",
+      "Order Year": 2024,
+      "Order Month": 12,
+      "Total_Orders": 472,
+      "Total_Revenue": 316042.83,
+      "Total_Profit": 43439.88,
+      "Profit_Margin_Pct": 13.74,
+      "MoM_Revenue_Growth_Pct": 14.33
+    },
+    {
+      "Year-Month": "2025-01",
+      "Order Year": 2025,
+      "Order Month": 1,
+      "Total_Orders": 301,
+      "Total_Revenue": 211596.49,
+      "Total_Profit": 36192.1,
+      "Profit_Margin_Pct": 17.1,
+      "MoM_Revenue_Growth_Pct": -33.05
+    },
+    {
+      "Year-Month": "2025-02",
+      "Order Year": 2025,
+      "Order Month": 2,
+      "Total_Orders": 291,
+      "Total_Revenue": 190196.95,
+      "Total_Profit": 31537.99,
+      "Profit_Margin_Pct": 16.58,
+      "MoM_Revenue_Growth_Pct": -10.11
+    },
+    {
+      "Year-Month": "2025-03",
+      "Order Year": 2025,
+      "Order Month": 3,
+      "Total_Orders": 329,
+      "Total_Revenue": 274804.96,
+      "Total_Profit": 43896.74,
+      "Profit_Margin_Pct": 15.97,
+      "MoM_Revenue_Growth_Pct": 44.48
+    },
+    {
+      "Year-Month": "2025-04",
+      "Order Year": 2025,
+      "Order Month": 4,
+      "Total_Orders": 372,
+      "Total_Revenue": 239809.59,
+      "Total_Profit": 35117.93,
+      "Profit_Margin_Pct": 14.64,
+      "MoM_Revenue_Growth_Pct": -12.73
+    },
+    {
+      "Year-Month": "2025-05",
+      "Order Year": 2025,
+      "Order Month": 5,
+      "Total_Orders": 369,
+      "Total_Revenue": 260655.25,
+      "Total_Profit": 45623.18,
+      "Profit_Margin_Pct": 17.5,
+      "MoM_Revenue_Growth_Pct": 8.69
+    },
+    {
+      "Year-Month": "2025-06",
+      "Order Year": 2025,
+      "Order Month": 6,
+      "Total_Orders": 344,
+      "Total_Revenue": 246553.86,
+      "Total_Profit": 42533.14,
+      "Profit_Margin_Pct": 17.25,
+      "MoM_Revenue_Growth_Pct": -5.41
+    },
+    {
+      "Year-Month": "2025-07",
+      "Order Year": 2025,
+      "Order Month": 7,
+      "Total_Orders": 363,
+      "Total_Revenue": 260362.46,
+      "Total_Profit": 45999.14,
+      "Profit_Margin_Pct": 17.67,
+      "MoM_Revenue_Growth_Pct": 5.6
+    },
+    {
+      "Year-Month": "2025-08",
+      "Order Year": 2025,
+      "Order Month": 8,
+      "Total_Orders": 388,
+      "Total_Revenue": 283681.68,
+      "Total_Profit": 45945.49,
+      "Profit_Margin_Pct": 16.2,
+      "MoM_Revenue_Growth_Pct": 8.96
+    },
+    {
+      "Year-Month": "2025-09",
+      "Order Year": 2025,
+      "Order Month": 9,
+      "Total_Orders": 376,
+      "Total_Revenue": 256547.51,
+      "Total_Profit": 40598.15,
+      "Profit_Margin_Pct": 15.82,
+      "MoM_Revenue_Growth_Pct": -9.57
+    },
+    {
+      "Year-Month": "2025-10",
+      "Order Year": 2025,
+      "Order Month": 10,
+      "Total_Orders": 436,
+      "Total_Revenue": 342377.14,
+      "Total_Profit": 57741.06,
+      "Profit_Margin_Pct": 16.86,
+      "MoM_Revenue_Growth_Pct": 33.46
+    },
+    {
+      "Year-Month": "2025-11",
+      "Order Year": 2025,
+      "Order Month": 11,
+      "Total_Orders": 462,
+      "Total_Revenue": 305057.13,
+      "Total_Profit": 43147.91,
+      "Profit_Margin_Pct": 14.14,
+      "MoM_Revenue_Growth_Pct": -10.9
+    },
+    {
+      "Year-Month": "2025-12",
+      "Order Year": 2025,
+      "Order Month": 12,
+      "Total_Orders": 519,
+      "Total_Revenue": 315998.13,
+      "Total_Profit": 49151.9,
+      "Profit_Margin_Pct": 15.55,
+      "MoM_Revenue_Growth_Pct": 3.59
+    }
+  ],
+  "seasonality": [
+    {
+      "Order Month": 1,
+      "Order Month Name": "Jan",
+      "Total_Orders": 732,
+      "Total_Revenue": 554564.24,
+      "Total_Profit": 94608.75
+    },
+    {
+      "Order Month": 2,
+      "Order Month Name": "Feb",
+      "Total_Orders": 707,
+      "Total_Revenue": 466580.3,
+      "Total_Profit": 77684.34
+    },
+    {
+      "Order Month": 3,
+      "Order Month Name": "Mar",
+      "Total_Orders": 881,
+      "Total_Revenue": 636489.43,
+      "Total_Profit": 101704.96
+    },
+    {
+      "Order Month": 4,
+      "Order Month Name": "Apr",
+      "Total_Orders": 911,
+      "Total_Revenue": 636108.12,
+      "Total_Profit": 102707.96
+    },
+    {
+      "Order Month": 5,
+      "Order Month Name": "May",
+      "Total_Orders": 940,
+      "Total_Revenue": 652937.22,
+      "Total_Profit": 109650.46
+    },
+    {
+      "Order Month": 6,
+      "Order Month Name": "Jun",
+      "Total_Orders": 949,
+      "Total_Revenue": 668624.49,
+      "Total_Profit": 108958.7
+    },
+    {
+      "Order Month": 7,
+      "Order Month Name": "Jul",
+      "Total_Orders": 931,
+      "Total_Revenue": 687107.37,
+      "Total_Profit": 117976.54
+    },
+    {
+      "Order Month": 8,
+      "Order Month Name": "Aug",
+      "Total_Orders": 1001,
+      "Total_Revenue": 697030.01,
+      "Total_Profit": 118426.82
+    },
+    {
+      "Order Month": 9,
+      "Order Month Name": "Sep",
+      "Total_Orders": 1041,
+      "Total_Revenue": 733074.8,
+      "Total_Profit": 123163.28
+    },
+    {
+      "Order Month": 10,
+      "Order Month Name": "Oct",
+      "Total_Orders": 1139,
+      "Total_Revenue": 813642.58,
+      "Total_Profit": 132059.2
+    },
+    {
+      "Order Month": 11,
+      "Order Month Name": "Nov",
+      "Total_Orders": 1280,
+      "Total_Revenue": 840926.87,
+      "Total_Profit": 116955.76
+    },
+    {
+      "Order Month": 12,
+      "Order Month Name": "Dec",
+      "Total_Orders": 1370,
+      "Total_Revenue": 895023.26,
+      "Total_Profit": 124916.57
+    }
+  ],
+  "category": [
+    {
+      "Category": "Technology",
+      "Total_Orders": 5131,
+      "Total_Units": 11970,
+      "Total_Revenue": 6320590.52,
+      "Total_Profit": 1063732.06,
+      "Avg_Discount_Pct": 10.41,
+      "Profit_Margin_Pct": 16.83,
+      "Revenue_Share_Pct": 76.32,
+      "Profit_Share_Pct": 80.05
+    },
+    {
+      "Category": "Furniture",
+      "Total_Orders": 2497,
+      "Total_Units": 5745,
+      "Total_Revenue": 1655694.93,
+      "Total_Profit": 178943.74,
+      "Avg_Discount_Pct": 10.76,
+      "Profit_Margin_Pct": 10.81,
+      "Revenue_Share_Pct": 19.99,
+      "Profit_Share_Pct": 13.47
+    },
+    {
+      "Category": "Office Supplies",
+      "Total_Orders": 4254,
+      "Total_Units": 9837,
+      "Total_Revenue": 305823.24,
+      "Total_Profit": 86137.54,
+      "Avg_Discount_Pct": 10.11,
+      "Profit_Margin_Pct": 28.17,
+      "Revenue_Share_Pct": 3.69,
+      "Profit_Share_Pct": 6.48
+    }
+  ],
+  "subcategory": [
+    {
+      "Category": "Technology",
+      "Subcategory": "Laptops & Computers",
+      "Total_Orders": 1632,
+      "Total_Revenue": 3331205.95,
+      "Total_Profit": 555916.97,
+      "Profit_Margin_Pct": 16.69
+    },
+    {
+      "Category": "Technology",
+      "Subcategory": "Smartphones & Tablets",
+      "Total_Orders": 1591,
+      "Total_Revenue": 2138171.14,
+      "Total_Profit": 319383.8,
+      "Profit_Margin_Pct": 14.94
+    },
+    {
+      "Category": "Technology",
+      "Subcategory": "Accessories & Peripherals",
+      "Total_Orders": 1908,
+      "Total_Revenue": 851213.43,
+      "Total_Profit": 188431.29,
+      "Profit_Margin_Pct": 22.14
+    },
+    {
+      "Category": "Furniture",
+      "Subcategory": "Desks & Tables",
+      "Total_Orders": 814,
+      "Total_Revenue": 796532.5,
+      "Total_Profit": 85873.16,
+      "Profit_Margin_Pct": 10.78
+    },
+    {
+      "Category": "Furniture",
+      "Subcategory": "Chairs & Seating",
+      "Total_Orders": 818,
+      "Total_Revenue": 553506.65,
+      "Total_Profit": 66210.29,
+      "Profit_Margin_Pct": 11.96
+    },
+    {
+      "Category": "Office Supplies",
+      "Subcategory": "Writing & Art",
+      "Total_Orders": 1419,
+      "Total_Revenue": 124436.34,
+      "Total_Profit": 35768.67,
+      "Profit_Margin_Pct": 28.74
+    },
+    {
+      "Category": "Office Supplies",
+      "Subcategory": "Binders & Organization",
+      "Total_Orders": 1430,
+      "Total_Revenue": 95547.8,
+      "Total_Profit": 27575.45,
+      "Profit_Margin_Pct": 28.86
+    },
+    {
+      "Category": "Furniture",
+      "Subcategory": "Storage & Bookcases",
+      "Total_Orders": 865,
+      "Total_Revenue": 305655.78,
+      "Total_Profit": 26860.29,
+      "Profit_Margin_Pct": 8.79
+    },
+    {
+      "Category": "Office Supplies",
+      "Subcategory": "Paper & Notebooks",
+      "Total_Orders": 1405,
+      "Total_Revenue": 85839.1,
+      "Total_Profit": 22793.42,
+      "Profit_Margin_Pct": 26.55
+    }
+  ],
+  "top10_products": [
+    {
+      "Product Name": "WorkStation Tower X200",
+      "Category": "Technology",
+      "Subcategory": "Laptops & Computers",
+      "Total_Orders": 439,
+      "Total_Units": 1010,
+      "Total_Revenue": 1277705.19,
+      "Total_Profit": 235470.08,
+      "Profit_Margin_Pct": 18.43
+    },
+    {
+      "Product Name": "ProBook 15 Ultra Laptop",
+      "Category": "Technology",
+      "Subcategory": "Laptops & Computers",
+      "Total_Orders": 420,
+      "Total_Units": 1012,
+      "Total_Revenue": 1045093.73,
+      "Total_Profit": 183965.23,
+      "Profit_Margin_Pct": 17.6
+    },
+    {
+      "Product Name": "NovaPhone 15 Pro",
+      "Category": "Technology",
+      "Subcategory": "Smartphones & Tablets",
+      "Total_Orders": 400,
+      "Total_Units": 921,
+      "Total_Revenue": 741164.44,
+      "Total_Profit": 127885.27,
+      "Profit_Margin_Pct": 17.25
+    },
+    {
+      "Product Name": "AeroSlim 14 Ultrabook",
+      "Category": "Technology",
+      "Subcategory": "Laptops & Computers",
+      "Total_Orders": 347,
+      "Total_Units": 808,
+      "Total_Revenue": 702623.27,
+      "Total_Profit": 106525.64,
+      "Profit_Margin_Pct": 15.16
+    },
+    {
+      "Product Name": "TabStudio Pro 12",
+      "Category": "Technology",
+      "Subcategory": "Smartphones & Tablets",
+      "Total_Orders": 404,
+      "Total_Units": 973,
+      "Total_Revenue": 650927.4,
+      "Total_Profit": 93645.08,
+      "Profit_Margin_Pct": 14.39
+    },
+    {
+      "Product Name": "PixelWave 8 5G",
+      "Category": "Technology",
+      "Subcategory": "Smartphones & Tablets",
+      "Total_Orders": 384,
+      "Total_Units": 891,
+      "Total_Revenue": 545010.42,
+      "Total_Profit": 80337.69,
+      "Profit_Margin_Pct": 14.74
+    },
+    {
+      "Product Name": "UltraWide 34 Curved Monitor",
+      "Category": "Technology",
+      "Subcategory": "Accessories & Peripherals",
+      "Total_Orders": 383,
+      "Total_Units": 881,
+      "Total_Revenue": 427483.95,
+      "Total_Profit": 76836.11,
+      "Profit_Margin_Pct": 17.97
+    },
+    {
+      "Product Name": "Apex Dual-Motor Standing Desk",
+      "Category": "Furniture",
+      "Subcategory": "Desks & Tables",
+      "Total_Orders": 288,
+      "Total_Units": 660,
+      "Total_Revenue": 370453.7,
+      "Total_Profit": 43965.73,
+      "Profit_Margin_Pct": 11.87
+    },
+    {
+      "Product Name": "OakCraft Executive Desk",
+      "Category": "Furniture",
+      "Subcategory": "Desks & Tables",
+      "Total_Orders": 287,
+      "Total_Units": 676,
+      "Total_Revenue": 330117.5,
+      "Total_Profit": 34083.7,
+      "Profit_Margin_Pct": 10.32
+    },
+    {
+      "Product Name": "Chromebook Flex 11",
+      "Category": "Technology",
+      "Subcategory": "Laptops & Computers",
+      "Total_Orders": 426,
+      "Total_Units": 1007,
+      "Total_Revenue": 305783.76,
+      "Total_Profit": 29956.02,
+      "Profit_Margin_Pct": 9.8
+    }
+  ],
+  "region": [
+    {
+      "Region": "West",
+      "Total_Orders": 3376,
+      "Unique_Customers": 899,
+      "Total_Revenue": 2483851.21,
+      "Total_Profit": 455482.68,
+      "Avg_Discount_Pct": 9.79,
+      "AOV": 735.74,
+      "Profit_Margin_Pct": 18.34,
+      "Revenue_Share_Pct": 29.99
+    },
+    {
+      "Region": "Central",
+      "Total_Orders": 3288,
+      "Unique_Customers": 643,
+      "Total_Revenue": 2229577.95,
+      "Total_Profit": 314583.63,
+      "Avg_Discount_Pct": 10.76,
+      "AOV": 678.1,
+      "Profit_Margin_Pct": 14.11,
+      "Revenue_Share_Pct": 26.92
+    },
+    {
+      "Region": "East",
+      "Total_Orders": 3125,
+      "Unique_Customers": 788,
+      "Total_Revenue": 2154640.89,
+      "Total_Profit": 373630.22,
+      "Avg_Discount_Pct": 9.91,
+      "AOV": 689.49,
+      "Profit_Margin_Pct": 17.34,
+      "Revenue_Share_Pct": 26.02
+    },
+    {
+      "Region": "South",
+      "Total_Orders": 2093,
+      "Unique_Customers": 539,
+      "Total_Revenue": 1414038.64,
+      "Total_Profit": 185116.81,
+      "Avg_Discount_Pct": 11.42,
+      "AOV": 675.6,
+      "Profit_Margin_Pct": 13.09,
+      "Revenue_Share_Pct": 17.07
+    }
+  ],
+  "segment": [
+    {
+      "Segment": "Corporate",
+      "Unique_Customers": 805,
+      "Total_Orders": 3943,
+      "Total_Revenue": 3657919.06,
+      "Total_Profit": 594504.17,
+      "AOV": 927.7,
+      "Revenue_Per_Customer": 4544.0,
+      "Profit_Margin_Pct": 16.25,
+      "Revenue_Share_Pct": 44.17
+    },
+    {
+      "Segment": "Consumer",
+      "Unique_Customers": 1299,
+      "Total_Orders": 5760,
+      "Total_Revenue": 3245447.65,
+      "Total_Profit": 516588.24,
+      "AOV": 563.45,
+      "Revenue_Per_Customer": 2498.42,
+      "Profit_Margin_Pct": 15.92,
+      "Revenue_Share_Pct": 39.19
+    },
+    {
+      "Segment": "Home Office",
+      "Unique_Customers": 544,
+      "Total_Orders": 2179,
+      "Total_Revenue": 1378741.98,
+      "Total_Profit": 217720.93,
+      "AOV": 632.74,
+      "Revenue_Per_Customer": 2534.45,
+      "Profit_Margin_Pct": 15.79,
+      "Revenue_Share_Pct": 16.65
+    }
+  ],
+  "retention": [
+    {
+      "Customer_Tier": "Loyal (5+ Orders)",
+      "Customer_Count": 645,
+      "Total_Orders": 8227,
+      "Total_Revenue": 5723328.34,
+      "Total_Profit": 918514.07,
+      "Avg_Customer_LTV": 8873.38,
+      "Customer_Share_Pct": 29.44,
+      "Revenue_Share_Pct": 69.1
+    },
+    {
+      "Customer_Tier": "Repeat (2-4 Orders)",
+      "Customer_Count": 1146,
+      "Total_Orders": 3255,
+      "Total_Revenue": 2270135.9,
+      "Total_Profit": 362764.45,
+      "Avg_Customer_LTV": 1980.92,
+      "Customer_Share_Pct": 52.3,
+      "Revenue_Share_Pct": 27.41
+    },
+    {
+      "Customer_Tier": "One-Time Customer",
+      "Customer_Count": 400,
+      "Total_Orders": 400,
+      "Total_Revenue": 288644.45,
+      "Total_Profit": 47534.82,
+      "Avg_Customer_LTV": 721.61,
+      "Customer_Share_Pct": 18.26,
+      "Revenue_Share_Pct": 3.49
+    }
+  ],
+  "discount_bands": [
+    {
+      "Discount_Band": "No Discount (0%)",
+      "Order_Count": 4525,
+      "Total_Revenue": 3567655.1,
+      "Total_Profit": 814196.02,
+      "Loss_Making_Orders": 13,
+      "Profit_Margin_Pct": 22.82,
+      "Loss_Rate_Pct": 0.29
+    },
+    {
+      "Discount_Band": "Low (1%-10%)",
+      "Order_Count": 3342,
+      "Total_Revenue": 2310711.46,
+      "Total_Profit": 384630.37,
+      "Loss_Making_Orders": 8,
+      "Profit_Margin_Pct": 16.65,
+      "Loss_Rate_Pct": 0.24
+    },
+    {
+      "Discount_Band": "Moderate (11%-20%)",
+      "Order_Count": 2134,
+      "Total_Revenue": 1401712.95,
+      "Total_Profit": 143940.51,
+      "Loss_Making_Orders": 111,
+      "Profit_Margin_Pct": 10.27,
+      "Loss_Rate_Pct": 5.2
+    },
+    {
+      "Discount_Band": "High (21%-30%)",
+      "Order_Count": 1087,
+      "Total_Revenue": 618071.0,
+      "Total_Profit": 14100.17,
+      "Loss_Making_Orders": 325,
+      "Profit_Margin_Pct": 2.28,
+      "Loss_Rate_Pct": 29.9
+    },
+    {
+      "Discount_Band": "Heavy (>30%)",
+      "Order_Count": 794,
+      "Total_Revenue": 383958.18,
+      "Total_Profit": -28053.73,
+      "Loss_Making_Orders": 474,
+      "Profit_Margin_Pct": -7.31,
+      "Loss_Rate_Pct": 59.7
+    }
+  ],
+  "payment_methods": [
+    {
+      "Payment Method": "Credit Card",
+      "Total_Orders": 4592,
+      "Total_Revenue": 3180607.73,
+      "Total_Profit": 489457.68,
+      "AOV": 692.64,
+      "Order_Share_Pct": 38.65
+    },
+    {
+      "Payment Method": "UPI / Digital Wallet",
+      "Total_Orders": 3223,
+      "Total_Revenue": 2255336.43,
+      "Total_Profit": 374670.87,
+      "AOV": 699.76,
+      "Order_Share_Pct": 27.13
+    },
+    {
+      "Payment Method": "Debit Card",
+      "Total_Orders": 2088,
+      "Total_Revenue": 1449981.94,
+      "Total_Profit": 229176.4,
+      "AOV": 694.44,
+      "Order_Share_Pct": 17.57
+    },
+    {
+      "Payment Method": "Net Banking",
+      "Total_Orders": 1265,
+      "Total_Revenue": 861941.45,
+      "Total_Profit": 142602.73,
+      "AOV": 681.38,
+      "Order_Share_Pct": 10.65
+    },
+    {
+      "Payment Method": "Cash on Delivery",
+      "Total_Orders": 714,
+      "Total_Revenue": 534241.14,
+      "Total_Profit": 92905.66,
+      "AOV": 748.24,
+      "Order_Share_Pct": 6.01
+    }
+  ]
+}

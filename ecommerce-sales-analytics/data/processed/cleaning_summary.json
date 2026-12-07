@@ -1,0 +1,57 @@
+{
+  "raw_rows": 12300,
+  "raw_columns": 14,
+  "missing_before": {
+    "Customer ID": 36,
+    "Sales": 40,
+    "Discount": 149,
+    "Profit": 99,
+    "Region": 65,
+    "Payment Method": 110
+  },
+  "exact_duplicates_removed": 300,
+  "order_id_duplicates_removed": 0,
+  "invalid_dates_dropped": 0,
+  "rows_dropped_missing_critical": 75,
+  "imputed_values": {
+    "Discount_filled_zero": 145,
+    "Region_filled_mode (West)": 65,
+    "Payment Method_filled_mode (Credit Card)": 110,
+    "Profit_filled_category_median_margin": 95
+  },
+  "invalid_business_rules_removed": {
+    "non_positive_quantity": 12,
+    "non_positive_sales": 0,
+    "out_of_range_discount": 13,
+    "total_invalid_rows_removed": 25
+  },
+  "iqr_bounds_by_category": {
+    "Furniture": {
+      "Q1": 262.33,
+      "Q3": 841.87,
+      "IQR": 579.54,
+      "Upper_Mild_1.5x": 1711.17
+    },
+    "Office Supplies": {
+      "Q1": 32.86,
+      "Q3": 92.77,
+      "IQR": 59.92,
+      "Upper_Mild_1.5x": 182.64
+    },
+    "Technology": {
+      "Q1": 312.75,
+      "Q3": 1636.65,
+      "IQR": 1323.9,
+      "Upper_Mild_1.5x": 3622.5
+    }
+  },
+  "extreme_outliers_removed": 18,
+  "mild_high_value_outliers_flagged": 714,
+  "clean_rows": 11882,
+  "clean_columns": 21,
+  "missing_after": 0,
+  "date_range": {
+    "min_date": "2023-01-01",
+    "max_date": "2025-12-31"
+  }
+}
